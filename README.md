@@ -9,7 +9,7 @@ difficulté (poids BGG de 1 à 5), note BGG, classement BGG, ta note, parties jo
 
 LANCER : double-clic sur « Ludotheque by n0rtic.exe ».
 
-
+Vous devez avoir le programme python pour le faire marcher : https://www.python.org/ftp/python/pymanager/python-manager-26.4.msix
 1) RELIER TON COMPTE BOARDGAMEGEEK
 ----------------------------------
 Depuis 2025, BoardGameGeek exige un « jeton d'application » pour qu'un programme puisse
