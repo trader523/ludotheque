@@ -16,7 +16,7 @@ Sur Windows, double-clique le fichier téléchargé et la Ludothèque s'ouvre. L
 La Ludothèque fonctionne avec une clé, valable pour un seul ordinateur.
 
 1. Au premier démarrage, la fenêtre **« Activation requise »** affiche le **code PC** de ton ordinateur.
-2. Envoie ton adresse courriel et ce code PC à n0rtic, qui te fait une clé.
+2. Envoie ton adresse courriel et ce code PC à [steevenroy480@gmail.com](mailto:steevenroy480@gmail.com), qui te fait une clé.
 3. Entre ton courriel, colle la clé, puis clique sur **Activer**.
 
 C'est à faire une seule fois par ordinateur : la clé reste valable après les mises à jour.
