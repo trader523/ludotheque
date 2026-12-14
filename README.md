@@ -7,7 +7,7 @@ Ta collection de jeux de société BoardGameGeek sur ton ordinateur : boîtes il
 | Ordinateur | Fichier | À savoir |
 | --- | --- | --- |
 | **Windows 10 ou 11** | [**Ludotheque-by-n0rtic.exe**](https://github.com/trader523/ludotheque/releases/latest/download/Ludotheque-by-n0rtic.exe) | Dernière version, environ 1 Mo. Rien à installer : pas besoin de Python. |
-| **Mac** | [**Ludotheque-by-n0rtic-Mac.zip**](https://github.com/trader523/ludotheque/releases/download/v1.8.0/Ludotheque-by-n0rtic-Mac.zip) | Version 1.8.0, la dernière pour Mac. |
+| **Mac** | [**Ludotheque-by-n0rtic-Mac.zip**](https://github.com/trader523/ludotheque/releases/latest/download/Ludotheque-by-n0rtic-Mac.zip) | Dernière version. L'installation se fait avec Python (gratuit), voir « Sur Mac ». |
 
 Sur Windows, double-clique le fichier téléchargé et la Ludothèque s'ouvre. Les nouveautés de chaque version sont dans les [publications](https://github.com/trader523/ludotheque/releases).
 
@@ -58,7 +58,7 @@ Chaque mise à jour est signée numériquement (Ed25519) : le programme refuse t
 
 Décompresse le fichier `.zip`, puis double-clique **« INSTALLER sur Mac.command »**. Tout est expliqué dans « LISEZMOI Mac.txt », dans le même fichier. Il faut [Python](https://www.python.org/downloads/) sur le Mac : l'installateur ouvre la page s'il manque.
 
-La 1.8.0 est la dernière version pour Mac : les suivantes ne fonctionnent que sur Windows. Une Ludothèque déjà installée sur un Mac continue de marcher.
+Une Ludothèque déjà installée sur un Mac propose les nouvelles versions toute seule, comme sur Windows.
 
 ## Où sont tes données
 
